@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dan Bolocan — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="bg-glow"></div>
+
+<nav class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="#" onclick="closeAll();return false;">
+      <span class="brand-dot"></span>Dan <em>Bolocan</em>
+    </a>
+    <div class="topbar-links" id="navLinks">
+      <a href="#" data-id="sobre-mi" onclick="openSection('sobre-mi');return false;">Sobre mí</a>
+      <a href="#" data-id="experiencia" onclick="openSection('experiencia');return false;">Experiencia</a>
+      <a href="#" data-id="formacion" onclick="openSection('formacion');return false;">Formación</a>
+      <a href="#" data-id="proyectos" onclick="openSection('proyectos');return false;">Proyectos</a>
+      <a href="#" data-id="contacto" onclick="openSection('contacto');return false;">Contacto</a>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#" onclick="openSection('sobre-mi');toggleMenu();return false;">Sobre mí</a>
+    <a href="#" onclick="openSection('experiencia');toggleMenu();return false;">Experiencia</a>
+    <a href="#" onclick="openSection('formacion');toggleMenu();return false;">Formación</a>
+    <a href="#" onclick="openSection('proyectos');toggleMenu();return false;">Proyectos</a>
+    <a href="#" onclick="openSection('contacto');toggleMenu();return false;">Contacto</a>
+  </div>
+</nav>
+
+<header class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-line"></span>
+      Curriculum Vitae · 2025
+      <span class="eyebrow-line"></span>
+    </div>
+    <h1 class="hero-name">
+      <span class="hero-first">Dan</span>
+      <em class="hero-last">Bolocan</em>
+    </h1>
+    <p class="hero-role">Desarrollador Web Junior · DAW</p>
+    <div class="hero-meta">
+      <span>📍 Zaragoza, Aragón</span>
+      <span class="meta-sep">·</span>
+      <span>🇲🇩 Origen moldavo</span>
+      <span class="meta-sep">·</span>
+      <span>19 años</span>
+      <span class="meta-sep">·</span>
+      <span class="meta-available">● Disponible para prácticas y primer empleo</span>
+    </div>
+    <p class="hero-hint">↓ Selecciona una sección</p>
+    <div class="hero-grid">
+      <button class="hg-btn" onclick="openSection('sobre-mi')">
+        <span class="hg-num">01</span>
+        <span class="hg-name">Sobre mí</span>
+        <span class="hg-arrow">→</span>
+      </button>
+      <button class="hg-btn" onclick="openSection('experiencia')">
+        <span class="hg-num">02</span>
+        <span class="hg-name">Experiencia</span>
+        <span class="hg-arrow">→</span>
+      </button>
+      <button class="hg-btn" onclick="openSection('formacion')">
+        <span class="hg-num">03</span>
+        <span class="hg-name">Formación</span>
+        <span class="hg-arrow">→</span>
+      </button>
+      <button class="hg-btn" onclick="openSection('proyectos')">
+        <span class="hg-num">04</span>
+        <span class="hg-name">Proyectos</span>
+        <span class="hg-arrow">→</span>
+      </button>
+      <button class="hg-btn" onclick="openSection('contacto')">
+        <span class="hg-num">05</span>
+        <span class="hg-name">Contacto</span>
+        <span class="hg-arrow">→</span>
+      </button>
+      <button class="hg-btn hg-btn-dl" onclick="downloadPDF()">
+        <span class="hg-num">↓</span>
+        <span class="hg-name">Descargar PDF</span>
+        <span class="hg-arrow">↓</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="overlay-bg" id="overlayBg" onclick="closeAll()"></div>
+
+<section class="panel" id="panel-sobre-mi">
+  <button class="panel-close" onclick="closeAll()"><span>✕</span> Volver</button>
+  <div class="panel-inner">
+    <div class="panel-tag">01 — Sobre mí</div>
+    <h2 class="panel-title">Quién <em>soy</em></h2>
+    <div class="panel-body">
+      <div class="about-split">
+        <div class="about-text-col">
+          <p>Soy <strong>Dan Bolocan</strong>. Vivo en <strong>Zaragoza</strong> y me estoy formando para trabajar como desarrollador web junior. Me gusta construir páginas limpias, rápidas y fáciles de usar.</p>
+          <p>Vengo de una base técnica en <strong>Sistemas Microinformáticos y Redes</strong> y ahora sigo creciendo en <strong>DAW</strong>. Eso me ayuda a entender tanto la parte visual como la parte técnica de un proyecto.</p>
+          <p>Busco un equipo donde pueda aprender, aportar y coger ritmo profesional. Trabajo con orden, me adapto rápido y me tomo en serio los plazos.</p>
+        </div>
+        <div class="about-stats-col">
+          <div class="astat"><span class="astat-n">3</span><span class="astat-l">meses en prácticas reales</span></div>
+          <div class="astat"><span class="astat-n">4</span><span class="astat-l">idiomas hablados</span></div>
+          <div class="astat"><span class="astat-n">2</span><span class="astat-l">ciclos de FP relacionados</span></div>
+          <div class="astat astat-accent"><span class="astat-n">19</span><span class="astat-l">años con foco y constancia</span></div>
+        </div>
+      </div>
+
+      <div class="lang-section">
+        <div class="lang-heading">Idiomas</div>
+        <div class="lang-cards">
+          <div class="lcard"><div class="lcard-flag">🇪🇸</div><div class="lcard-lang">Español</div><div class="lcard-lvl lvl-nat">Nativo</div></div>
+          <div class="lcard"><div class="lcard-flag">🇲🇩</div><div class="lcard-lang">Rumano</div><div class="lcard-lvl lvl-nat">Nativo</div></div>
+          <div class="lcard"><div class="lcard-flag">🇬🇧</div><div class="lcard-lang">Inglés</div><div class="lcard-lvl lvl-b2">B2</div></div>
+          <div class="lcard"><div class="lcard-flag">🇷🇺</div><div class="lcard-lang">Ruso</div><div class="lcard-lvl lvl-bas">Básico</div></div>
+        </div>
+      </div>
+
+      <div class="lang-section">
+        <div class="lang-heading">Perfil técnico</div>
+        <div class="hs-groups">
+          <div class="hs-group">
+            <div class="hs-group-title">Frontend</div>
+            <div class="hs-skills">
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">HTML5</span><span class="hs-tag hs-solid">Sólido</span></div><div class="hs-bar"><div class="hs-fill" style="--w:92%"></div></div></div>
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">CSS3 / responsive</span><span class="hs-tag hs-solid">Sólido</span></div><div class="hs-bar"><div class="hs-fill" style="--w:86%"></div></div></div>
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">JavaScript</span><span class="hs-tag hs-comp">Competente</span></div><div class="hs-bar"><div class="hs-fill" style="--w:72%"></div></div></div>
+            </div>
+          </div>
+          <div class="hs-group">
+            <div class="hs-group-title">Backend y datos</div>
+            <div class="hs-skills">
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">PHP</span><span class="hs-tag hs-comp">Competente</span></div><div class="hs-bar"><div class="hs-fill" style="--w:60%"></div></div></div>
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">MySQL / SQL</span><span class="hs-tag hs-comp">Competente</span></div><div class="hs-bar"><div class="hs-fill" style="--w:64%"></div></div></div>
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">WordPress</span><span class="hs-tag hs-solid">Sólido</span></div><div class="hs-bar"><div class="hs-fill" style="--w:80%"></div></div></div>
+            </div>
+          </div>
+          <div class="hs-group">
+            <div class="hs-group-title">Herramientas</div>
+            <div class="hs-skills">
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">Git / GitHub</span><span class="hs-tag hs-comp">Competente</span></div><div class="hs-bar"><div class="hs-fill" style="--w:68%"></div></div></div>
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">Linux / redes</span><span class="hs-tag hs-comp">Competente</span></div><div class="hs-bar"><div class="hs-fill" style="--w:74%"></div></div></div>
+              <div class="hs-row"><div class="hs-info"><span class="hs-name">VirtualBox</span><span class="hs-tag hs-comp">Competente</span></div><div class="hs-bar"><div class="hs-fill" style="--w:66%"></div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="hs-legend">
+          <span><span class="hs-dot hs-dot-solid"></span>Sólido +75%</span>
+          <span><span class="hs-dot hs-dot-comp"></span>Competente 50–75%</span>
+          <span><span class="hs-dot hs-dot-learn"></span>Aprendiendo &lt;50%</span>
+        </div>
+      </div>
+
+      <div class="lang-section">
+        <div class="lang-heading">Forma de trabajar</div>
+        <div class="ss-grid">
+          <div class="ss-card"><div class="ss-letter">R</div><div class="ss-name">Responsabilidad</div><div class="ss-desc">Cumplo plazos, aviso si surge un problema y dejo el trabajo ordenado para que otro lo continúe sin perder tiempo.</div></div>
+          <div class="ss-card"><div class="ss-letter">T</div><div class="ss-name">Trabajo en equipo</div><div class="ss-desc">Me adapto bien a equipos pequeños y a contextos con más gente. Escucho, pregunto y cierro tareas.</div></div>
+          <div class="ss-card"><div class="ss-letter">A</div><div class="ss-name">Aprendizaje rápido</div><div class="ss-desc">Entro en nuevas herramientas sin bloquearme. Me centro en entender la base y luego avanzo por mi cuenta.</div></div>
+          <div class="ss-card"><div class="ss-letter">P</div><div class="ss-name">Proactividad</div><div class="ss-desc">No espero a que todo esté explicado. Busco mejoras, pruebo soluciones y propongo cambios simples.</div></div>
+          <div class="ss-card"><div class="ss-letter">C</div><div class="ss-name">Comunicación</div><div class="ss-desc">Explico problemas técnicos con claridad. Eso me ayuda en equipo y también con clientes o usuarios.</div></div>
+          <div class="ss-card"><div class="ss-letter">O</div><div class="ss-name">Orden</div><div class="ss-desc">Me gusta estructurar archivos, nombres y tareas. Eso me ahorra errores y hace el proyecto más fácil de mantener.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="panel-experiencia">
+  <button class="panel-close" onclick="closeAll()"><span>✕</span> Volver</button>
+  <div class="panel-inner">
+    <div class="panel-tag">02 — Experiencia</div>
+    <h2 class="panel-title">Experiencia <em>profesional</em></h2>
+    <div class="panel-body">
+      <div class="exp-block">
+        <div class="exp-timeline-dot"></div>
+        <div class="exp-header-row">
+          <div>
+            <div class="exp-badge">PRÁCTICAS · 2025</div>
+            <div class="exp-role">Desarrollador Web</div>
+            <div class="exp-company">Ministerio de Educación del Gobierno de Aragón</div>
+            <div class="exp-loc">📍 Zaragoza, Aragón · 3 meses</div>
+          </div>
+          <a class="exp-site" href="https://eoisaragon.catedu.es" target="_blank" rel="noreferrer">eoisaragon.catedu.es ↗</a>
+        </div>
+        <ul class="exp-ul">
+          <li>Mantenimiento y mejora de la plataforma pública <strong>EOIs Aragón</strong>, con contenido visible para miles de usuarios.</li>
+          <li>Ajuste de estructura, maquetación y bloques de contenido dentro de <strong>WordPress</strong>.</li>
+          <li>Apoyo al equipo técnico en tareas de revisión, pruebas y corrección de errores visuales.</li>
+          <li>Resolución de incidencias en producción y verificación de cambios antes de publicar.</li>
+          <li>Uso de <strong>Git</strong> para controlar versiones y trabajar con más orden en equipo.</li>
+        </ul>
+        <div class="exp-tags">
+          <span>HTML5</span><span>CSS3</span><span>WordPress</span><span>Git</span><span>PHP básico</span><span>Trabajo en equipo</span><span>Soporte técnico</span>
+        </div>
+      </div>
+      <div class="exp-block">
+        <div class="exp-timeline-dot"></div>
+        <div class="exp-header-row">
+          <div>
+            <div class="exp-badge">PROYECTO REAL</div>
+            <div class="exp-role">Desarrollo y mantenimiento web</div>
+            <div class="exp-company">Portfolio, pruebas y páginas personales</div>
+            <div class="exp-loc">Zaragoza · proyectos propios y académicos</div>
+          </div>
+        </div>
+        <ul class="exp-ul">
+          <li>Diseño de páginas web personales con estilo limpio, navegación clara y contenido orientado a presentar perfil profesional.</li>
+          <li>Pruebas de responsive, organización de componentes y mejora visual continua.</li>
+          <li>Trabajo constante con HTML, CSS y JavaScript para afianzar base frontend.</li>
+        </ul>
+        <div class="exp-tags">
+          <span>Frontend</span><span>Responsive</span><span>UI</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="panel-formacion">
+  <button class="panel-close" onclick="closeAll()"><span>✕</span> Volver</button>
+  <div class="panel-inner">
+    <div class="panel-tag">03 — Formación</div>
+    <h2 class="panel-title">Formación <em>académica</em></h2>
+    <div class="panel-body">
+      <div class="edu-items">
+        <div class="edu-item">
+          <div class="edu-year-col">
+            <div class="edu-year">2025</div>
+            <div class="edu-status edu-status-now">EN CURSO</div>
+          </div>
+          <div class="edu-line"></div>
+          <div class="edu-info">
+            <div class="edu-title">Técnico Superior en Desarrollo de Aplicaciones Web (DAW)</div>
+            <div class="edu-center">CPIFP Los Enlaces · Zaragoza</div>
+            <ul class="edu-ul">
+              <li>Diseño y desarrollo frontend con HTML, CSS y JavaScript.</li>
+              <li>Programación backend con PHP y conexión con bases de datos.</li>
+              <li>Bases de datos relacionales, consultas SQL y modelado.</li>
+              <li>Despliegue de aplicaciones web y uso de servidores.</li>
+              <li>Trabajo con Git, GitHub y control de versiones.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year-col">
+            <div class="edu-year">2023–25</div>
+            <div class="edu-status edu-status-done">COMPLETADO</div>
+          </div>
+          <div class="edu-line edu-line-done"></div>
+          <div class="edu-info">
+            <div class="edu-title">Técnico en Sistemas Microinformáticos y Redes (SMR)</div>
+            <div class="edu-center">IES Santiago Hernández · Zaragoza</div>
+            <ul class="edu-ul">
+              <li>Instalación y mantenimiento de sistemas Windows y GNU/Linux.</li>
+              <li>Redes TCP/IP, routing, switching y resolución de averías.</li>
+              <li>Virtualización, hardware y montaje de equipos.</li>
+              <li>Soporte técnico y atención directa a usuarios.</li>
+              <li>Base sólida para entender la parte técnica de una web completa.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="panel-proyectos">
+  <button class="panel-close" onclick="closeAll()"><span>✕</span> Volver</button>
+  <div class="panel-inner">
+    <div class="panel-tag">04 — Proyectos</div>
+    <h2 class="panel-title">Proyectos <em>&amp; portfolio</em></h2>
+    <div class="panel-body">
+      <p class="panel-intro">Aquí tienes piezas reales y otras en desarrollo. La idea es enseñar trabajo, criterio visual y capacidad de terminar proyectos.</p>
+      <div class="proj-grid">
+        <a class="proj-card" href="https://eoisaragon.catedu.es" target="_blank" rel="noreferrer">
+          <div class="proj-top-row"><span class="proj-badge">Web real · prácticas</span><span class="proj-arr">↗</span></div>
+          <div class="proj-name">EOIs Aragón</div>
+          <div class="proj-desc">Plataforma oficial de Escuelas Oficiales de Idiomas de Aragón. Participé en mantenimiento, ajustes visuales y tareas de contenido durante las prácticas.</div>
+          <div class="proj-techs"><span>WordPress</span><span>HTML</span><span>CSS</span><span>PHP</span></div>
+          <div class="proj-url">Ver proyecto ↗</div>
+        </a>
+        <a class="proj-card" href="https://estrellatoantesdelafama.danbolocan13.workers.dev/" target="_blank" rel="noreferrer">
+          <div class="proj-top-row"><span class="proj-badge">Proyecto personal</span><span class="proj-arr">↗</span></div>
+          <div class="proj-name">Estrella, antes de la fama</div>
+          <div class="proj-desc">Sitio web personal de estilo promocional. Lo usé para practicar estructura, presentación visual y despliegue en la web.</div>
+          <div class="proj-techs"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Deploy</span></div>
+          <div class="proj-url">Abrir demo ↗</div>
+        </a>
+        <a class="proj-card" href="https://github.com/danpanzgz" target="_blank" rel="noreferrer">
+          <div class="proj-top-row"><span class="proj-badge">GitHub</span><span class="proj-arr">↗</span></div>
+          <div class="proj-name">@danpanzgz</div>
+          <div class="proj-desc">Repositorio y perfil con trabajos del ciclo, ejercicios, pruebas de frontend y proyectos que voy subiendo mientras avanzo.</div>
+          <div class="proj-techs"><span>Git</span><span>Repos</span><span>DAW</span><span>SMR</span></div>
+          <div class="proj-url">Ver perfil ↗</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="panel-contacto">
+  <button class="panel-close" onclick="closeAll()"><span>✕</span> Volver</button>
+  <div class="panel-inner">
+    <div class="panel-tag">05 — Contacto</div>
+    <h2 class="panel-title">Ponerse en <em>contacto</em></h2>
+    <div class="panel-body">
+      <p class="panel-intro">Si buscas a alguien joven, con base técnica y ganas de seguir creciendo, aquí tienes una forma directa de localizarme.</p>
+      <div class="ct-grid">
+        <a class="ct-card" href="mailto:danbolocan13@gmail.com">
+          <div class="ct-icon">✉</div>
+          <div class="ct-label">Email</div>
+          <div class="ct-val">danbolocan13@gmail.com</div>
+          <div class="ct-cta">Enviar correo ↗</div>
+        </a>
+        <a class="ct-card" href="https://github.com/danpanzgz" target="_blank" rel="noreferrer">
+          <div class="ct-icon">⌥</div>
+          <div class="ct-label">GitHub</div>
+          <div class="ct-val">@danpanzgz</div>
+          <div class="ct-cta">Ver perfil ↗</div>
+        </a>
+        <div class="ct-card">
+          <div class="ct-icon">◎</div>
+          <div class="ct-label">Ubicación</div>
+          <div class="ct-val">Zaragoza, Aragón</div>
+
+          <div class="ct-label" style="margin-top:10px;">Teléfono</div>
+          <div class="ct-val">+34 643 283 550</div>
+
+          <div class="ct-cta" style="opacity:0.5">Origen moldavo</div>
+        </div>
+        <div class="ct-card ct-card-dl" onclick="downloadPDF()">
+          <div class="ct-icon">↓</div>
+          <div class="ct-label">Descargar</div>
+          <div class="ct-val">Curriculum Vitae PDF</div>
+          <div class="ct-cta">Descargar ahora ↓</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pdf-overlay" id="pdfOverlay" style="display:none">
+  <div class="pdf-box"><div class="pdf-spin"></div>Descargando…</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
